@@ -1,0 +1,11 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #F9957F, #F2F5D0);
+}
+
